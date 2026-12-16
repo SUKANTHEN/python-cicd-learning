@@ -1,6 +1,6 @@
 import pytest
 
-from calculator import add,subtract,divide, multiply
+from calculator import add,subtract,divide, multiply, power
 
 def test_add():
     assert add(10,20) == 30
@@ -17,3 +17,6 @@ def test_divide():
 def test_divide_by_zero():
     with pytest.raises(ValueError):
         divide(10,0)
+
+def test_power():
+    assert power(2, 3) == 8
